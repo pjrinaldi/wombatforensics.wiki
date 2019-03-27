@@ -1,10 +1,9 @@
-So until I get a release finished, here are instructions to get Wombat Forensics compiled on your own. This has been tested to work on Ubuntu and Elementary OS.
+So until I get a release finished, here are instructions to get Wombat Forensics compiled on your own. This has been tested to work on Ubuntu 16.04 LTS OS.
 
-First off, you need Qt5.11.x installed. You also need to have the Qt bin file in your $PATH so it will work.
+First off, you need Qt5.9.x installed. You also need to have the Qt bin file in your $PATH so it will work.
 
- 1. Install and Configure Qt5.11.2 (I use the Qt Installer rather than package management)
- 2. Install the additional packages (and their dependencies) through apt: mesa-common-dev, libtsk-dev, libewf-dev,
-    libpulse-dev, libglu1-mesa-dev
+ 1. Install and Configure Qt5.9.2 (I use the Qt Installer rather than package management)
+ 2. Install the additional packages (and their dependencies) through apt: mesa-common-dev, libtsk-dev, libewf-dev, libpulse-dev, libglu1-mesa-dev, afflib-tools, ewftools, libewf, libtsk13, sleuthkit
  3. Create a directory in /usr/local/lib/ named "outsidein".
  4. cp the outsidein library files to the new outsidein directory: sudo cp lib/* /usr/local/lib/outsidein/
  5. Add the /usr/local/lib/outsidein path to a file called outsidein.conf in /etc/ld.so.conf.d/
