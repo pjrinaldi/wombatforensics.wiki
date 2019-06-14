@@ -9,4 +9,4 @@ First off, you need Qt5.12.x installed. You also need to have the Qt bin file in
 
 That's it... you should end up with a debug and release wombatforensics executable in the respective sub directory.
 
-Notes: Currently, only a debug version compiles since I haven't done any releases yet, so the file should be bigger than the released version. Use the software and report any software bugs/feature requests back to me so I can work on them.
+Use the software and report any software bugs/feature requests back to me so I can work on them.
