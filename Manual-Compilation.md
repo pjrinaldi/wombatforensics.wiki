@@ -7,6 +7,6 @@ First off, you need Qt5.12.x installed. You also need to have the Qt bin file in
 3. sudo cp tskextra/*.h to their respective directories in /usr/include/tsk/* fs->fs, vs->vs, base->base
 4. run "make", if it fails, run: "qmake wombatforensics.pro"
 
-That's it... you should end up with a wombatforensics executable in the main directory.
+That's it... you should end up with a debug and release wombatforensics executable in the respective sub directory.
 
 Notes: Currently, only a debug version compiles since I haven't done any releases yet, so the file should be bigger than the released version. Use the software and report any software bugs/feature requests back to me so I can work on them.
