@@ -6,10 +6,17 @@ Roadmap for the v0.1 Release
 
 Roadmap for the v0.2 Release
 
-* Add Tagging capability (Bookmarking)
-* Add Initial Reporting capability.
-
-Reporting will be done a little differently. As you add evidence, a preview report will be created. There will be settings to decide what gets placed in the preview report, as well as other settings pertaining to the report for publishing. The difference will be linked files and thumbnails. This information will not be included in the preview report. 
+* Add Tagging capability (Bookmarking) - Done
+* Add Initial Reporting capability - Done
+* Add Tag Manually Carved Section - Done
+* Add Simple Search to Hex Editor - Done
+* Add Settings for Default Case Path, Default Report Path, and AutoSave Interval - Done
+* Add Video Thumbnailing - Done
+* Overhaul/Improve Category/Signature values - Done
+* Add Game for Time Intensive Processing Jobs - Done (xchomp - pacman clone)
+* Add Publish Reporting - In Progress
+* Add Install Script to simplify compile/install tasks - Not Started
+* Update About Page with Attribution where needed - Not Started
 
 Roadmap for the v0.3 Release
 
