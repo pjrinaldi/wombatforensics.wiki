@@ -21,4 +21,6 @@ Roadmap for the v0.2 Release
 Roadmap for the v0.3 Release
 
 * Dig Deeper Carving
-* Add Initial Searching capability
+* Artifact Viewers
+* More Searching Capabilities
+* ?
