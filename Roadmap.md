@@ -7,10 +7,10 @@ Roadmap for the v0.1 Release
 Roadmap for the v0.2 Release
 
 * Add Tagging capability (Bookmarking) - Done
-* Add Initial Reporting capability - Done
+* Add Preview Reporting capability - Done
 * Add Tag Manually Carved Section - Done
 * Add Simple Search to Hex Editor - Done
-* Add Settings for Default Case Path, Default Report Path, and AutoSave Interval - Done
+* Add Settings for Default Case Path, Default Report Path, TimeZone selection, and AutoSave Interval - Done
 * Add Video Thumbnailing - Done
 * Overhaul/Improve Category/Signature values - Done
 * Add Game for Time Intensive Processing Jobs - Done (xchomp - pacman clone)
