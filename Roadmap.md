@@ -23,4 +23,4 @@ Roadmap for the v0.3 Release
 * Dig Deeper Carving
 * Artifact Viewers
 * More Searching Capabilities
-* ?
+* Export to Forensic Image (maybe)
