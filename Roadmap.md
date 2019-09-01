@@ -14,7 +14,7 @@ Roadmap for the v0.2 Release
 * Add Video Thumbnailing - Done
 * Overhaul/Improve Category/Signature values - Done
 * Add Game for Time Intensive Processing Jobs - Done (xchomp - pacman clone)
-* Add Publish Reporting - In Progress
+* Add Publish Reporting - Done
 * Add Install Script to simplify compile/install tasks - Not Started
 * Update About Page with Attribution where needed - Not Started
 
@@ -24,3 +24,5 @@ Roadmap for the v0.3 Release
 * Artifact Viewers
 * More Searching Capabilities
 * Export to Forensic Image (maybe)
+* Store Filter Setting so it gets applied when re-opened.
+* ???
