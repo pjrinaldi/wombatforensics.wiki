@@ -25,4 +25,5 @@ Roadmap for the v0.3 Release
 * More Searching Capabilities
 * Export to Forensic Image (maybe)
 * Store Filter Setting so it gets applied when re-opened.
-* ???
+* Implement lnk file parser/viewer
+* Implement recycle bin $I file parser/viewer
