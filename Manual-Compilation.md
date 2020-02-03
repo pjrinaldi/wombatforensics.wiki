@@ -1,7 +1,7 @@
 So until I get a release finished, here are instructions to get Wombat Forensics compiled on your own. This has been tested to work on Arch Linux with the BlackArch repo's enabled for easy forensic tool access.
 
-1. Install Qt5.12.3 (I am using package management right now, I have qt installer version 5.12.3 installed if I want to switch to that for compilation).
-2. Install the additional packages (and their dependencies) through pacman: libewf, afflib, sleuthkit, libtar, gst-plugins-*, gst-libav, gst-transcoder for video, and image filters for viewing images, such as libjpeg, libpng, etc.
+1. Install Qt5.14.1 (I am using package management right now, I have qt installer version 5.14.1 installed if I want to switch to that for compilation).
+2. Install the additional packages (and their dependencies) through pacman: libewf, afflib, sleuthkit, libtar, qtav, ffmpegthumbnailer, gst-plugins-*, gst-libav, gst-transcoder for video, and image filters for viewing images, such as libjpeg, libpng, etc.
 3. sudo cp tskextra/*.h to their respective directories in /usr/include/tsk/* fs->fs, vs->vs, base->base
 4. run "make", if it fails, run: "qmake wombatforensics.pro", then run "make" again.
 
