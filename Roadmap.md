@@ -23,7 +23,9 @@ Roadmap for the v0.3 Release
 * Dig Deeper Carving
 * Artifact Viewers
 * More Searching Capabilities
-* Export to Forensic Image (maybe)
+* Export to Forensic Image (maybe) AFF4 or sfsimage
 * Store Filter Setting so it gets applied when re-opened.
 * Implement lnk file parser/viewer
 * Implement recycle bin $I file parser/viewer
+* Implement apfs support from sleuthkit
+* Ensure reading all artifacts from HFS+
