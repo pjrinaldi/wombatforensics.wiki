@@ -4,7 +4,7 @@ This script can be run to implement all the needed per-requisites to compile wom
 
 So until I get a release finished, here are instructions to get Wombat Forensics compiled on your own. This has been tested to work on Arch Linux with either the BlackArch repo's enabled for easy forensic tool access or using afflib from the AUR.
 
-1. Download the v0.2 assets from the releases page: https://github.com/pjrinaldi/wombatforensics/archive/v0.2.tar.gz
+1. Download the v0.2 assets from the releases page: [wombat forensics v0.2 tar.gz](https://github.com/pjrinaldi/wombatforensics/archive/v0.2.tar.gz)
 2. tar -xzf the downloaded file.
 3. run the archinstall.sh script.
 
