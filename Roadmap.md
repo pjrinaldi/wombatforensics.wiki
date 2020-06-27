@@ -15,17 +15,15 @@ Roadmap for the v0.2 Release
 * Overhaul/Improve Category/Signature values - Done
 * Add Game for Time Intensive Processing Jobs - Done (xchomp - pacman clone)
 * Add Publish Reporting - Done
-* Add Install Script to simplify compile/install tasks - Not Started
-* Update About Page with Attribution where needed - Not Started
+* Add Install Script to simplify compile/install tasks - Done
+* Update About Page with Attribution where needed - Done
 
 Roadmap for the v0.3 Release
 
-* Dig Deeper Carving
-* Artifact Viewers
-* More Searching Capabilities
-* Export to Forensic Image (maybe) AFF4 or sfsimage
-* Store Filter Setting so it gets applied when re-opened.
-* Implement lnk file parser/viewer
-* Implement recycle bin $I file parser/viewer
-* Implement apfs support from sleuthkit
-* Ensure reading all artifacts from HFS+
+* Dig Deeper Carving (Semi-Smart carving implemented)
+* Artifact Viewers (PDF Viewer Added)
+* Store Filter Setting so it gets applied when re-opened. - Not Started
+* Implement lnk file parser/viewer - Done
+* Implement recycle bin $I file parser/viewer - Done
+* Implement apfs support from sleuthkit - Done
+* Ensure reading all artifacts from HFS+ - Done
