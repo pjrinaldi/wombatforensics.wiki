@@ -6,5 +6,5 @@ This wiki will contain documentation related to the development, deployment, and
 Latest News
 --
 
-Currently, the v0.1 release is out and I am almost ready to publish the v0.2 release.
+Working on the v0.3 release.
 
