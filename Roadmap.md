@@ -20,10 +20,23 @@ Roadmap for the v0.2 Release
 
 Roadmap for the v0.3 Release
 
-* Dig Deeper Carving (Semi-Smart carving implemented)
-* Artifact Viewers (PDF Viewer Added)
+* Dig Deeper Carving (Semi-Smart carving implemented for jpg, gif, png, pdf, and mpg) - Done
+* Artifact Viewers (PDF Viewer Added) - Done
 * Store Filter Setting so it gets applied when re-opened. - Not Started
 * Implement lnk file parser/viewer - Done
 * Implement recycle bin $I file parser/viewer - Done
 * Implement apfs support from sleuthkit - Done
 * Ensure reading all artifacts from HFS+ - Done
+
+Roadmap for the v0.4 Release
+
+* Registry Viewer and subsequent reporting
+
+Future Releases
+
+* Other semi-smart carvers such as docx, xlsx, pptx, mp4, mbox, eml, msg, zip, doc, xls, ppt
+* Artifact Viewers (office, email, old office)
+* SQLite Viewer and subsequent reporting
+* Look into BTRFS support
+* Jump List Parser/Viewer
+* Archive Extraction (tar, gzip, bzip2, xz, etc)
