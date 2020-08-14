@@ -22,15 +22,15 @@ Roadmap for the v0.3 Release
 
 * Dig Deeper Carving (Semi-Smart carving implemented for jpg, gif, png, pdf, and mpg) - Done
 * Artifact Viewers (PDF Viewer Added) - Done
-* Store Filter Setting so it gets applied when re-opened. - Not Started
 * Implement lnk file parser/viewer - Done
-* Implement recycle bin $I file parser/viewer - Done
+* Implement recycle bin INFO2/$I file parser/viewer - Done
 * Implement apfs support from sleuthkit - Done
 * Ensure reading all artifacts from HFS+ - Done
 
 Roadmap for the v0.4 Release
 
 * Registry Viewer and subsequent reporting
+* Store Filter Setting so it gets applied when re-opened. - Not Started
 
 Future Releases
 
