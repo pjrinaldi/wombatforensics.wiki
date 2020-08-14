@@ -6,7 +6,7 @@ So until I get a release finished, here are instructions to get Wombat Forensics
 
 1. Download the v0.3 assets from the releases page: [wombat forensics v0.3 tar.gz](https://github.com/pjrinaldi/wombatforensics/archive/v0.3.tar.gz)
 2. tar -xzf the downloaded file.
-3. run the archinstall.sh script.
+3. run the archinstall.sh script
 
 Since we are at v0.3, it is best to run the debug version if you want to report any bugs. I would appreciate anyone using it to report bugs as you come across them.
 
