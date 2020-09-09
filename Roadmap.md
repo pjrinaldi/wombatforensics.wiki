@@ -29,7 +29,9 @@ Roadmap for the v0.3 Release
 
 Roadmap for the v0.4 Release
 
-* Registry Viewer and subsequent reporting
+* Registry Viewer and subsequent reporting - In Progress
+* Creating a Forensic Image in RAW or SquashFS'd RAW format with MD5 and log file - In Progress
+* Export Files to a Logical Forensic Image (SquashFS'd Logical Image) - Not Started
 * Store Filter Setting so it gets applied when re-opened. - Not Started
 
 Future Releases
