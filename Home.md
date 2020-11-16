@@ -7,4 +7,5 @@ Latest News
 --
 
 Working on the v0.4 release.
+During the v0.4 coding, I decided to remove TSK filesystem parsing instead to opt for my own so I can add parsing other filesystems not covered by the sleuthkit. Currently wrapping up FAT12 and then will move on to FAT16, FAT32, EXFAT, NTFS, and EXT2/3/4 for the v0.4 release.
 
