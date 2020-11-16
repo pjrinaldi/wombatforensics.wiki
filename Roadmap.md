@@ -29,16 +29,18 @@ Roadmap for the v0.3 Release
 
 Roadmap for the v0.4 Release
 
-* Registry Viewer and subsequent reporting - In Progress
-* Creating a Forensic Image in RAW or SquashFS'd RAW format with MD5 and log file - In Progress
+* Registry Viewer and subsequent reporting - Done
+* Creating a Forensic Image in RAW or ZMG'd RAW format with MD5 and log file - Done
 * Export Files to a Logical Forensic Image (SquashFS'd Logical Image) - Not Started
 * Store Filter Setting so it gets applied when re-opened. - Not Started
+* Switching from TSK filesystem parsing to manually parsing file systems on my own. - In Progress
+* Parsing FAT12, FAT16, FAT32, NTFS, and EXT2/3/4 - In Progress
 
 Future Releases
 
 * Other semi-smart carvers such as docx, xlsx, pptx, mp4, mbox, eml, msg, zip, doc, xls, ppt
 * Artifact Viewers (office, email, old office)
 * SQLite Viewer and subsequent reporting
-* Look into BTRFS support
+* Look into UDF, BTRFS, XFS, ZFS support
 * Jump List Parser/Viewer
 * Archive Extraction (tar, gzip, bzip2, xz, etc)
