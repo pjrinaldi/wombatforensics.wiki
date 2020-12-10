@@ -24,20 +24,20 @@ Roadmap for the v0.3 Release
 * Artifact Viewers (PDF Viewer Added) - Done
 * Implement lnk file parser/viewer - Done
 * Implement recycle bin INFO2/$I file parser/viewer - Done
-* Implement apfs support from sleuthkit - Done
-* Ensure reading all artifacts from HFS+ - Done
+* Implement apfs support from sleuthkit - Done (Support was removed during v0.4 development)
+* Ensure reading all artifacts from HFS+ - Done (Support was removed during v0.4 development)
 
 Roadmap for the v0.4 Release
 
 * Registry Viewer and subsequent reporting - Done
 * Creating a Forensic Image in RAW or ZMG'd RAW format with MD5 and log file - Done
-* Export Files to a Logical Forensic Image (SquashFS'd Logical Image) - Not Started
 * Store Filter Setting so it gets applied when re-opened. - Not Started
 * Switching from TSK filesystem parsing to manually parsing file systems on my own. - In Progress
 * Parsing FAT12/16/32, EXFAT, NTFS, and EXT2/3/4 - In Progress (FAT12/16/32 done)
 
 Future Releases
 
+* Export Files to a Logical Forensic Image (SquashFS'd/EROSFS'd or some othe read-only FS Logical Image) - Not Started
 * Add Apple File System support: HFS, HFS+, and APFS
 * Add other Linux File System support: BTRFS, XFS, ZFS
 * Add Bitlocker identification/support
