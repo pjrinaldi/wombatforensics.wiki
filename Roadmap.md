@@ -34,13 +34,16 @@ Roadmap for the v0.4 Release
 * Export Files to a Logical Forensic Image (SquashFS'd Logical Image) - Not Started
 * Store Filter Setting so it gets applied when re-opened. - Not Started
 * Switching from TSK filesystem parsing to manually parsing file systems on my own. - In Progress
-* Parsing FAT12, FAT16, FAT32, NTFS, and EXT2/3/4 - In Progress
+* Parsing FAT12/16/32, EXFAT, NTFS, and EXT2/3/4 - In Progress (FAT12/16/32 done)
 
 Future Releases
 
+* Add Apple File System support: HFS, HFS+, and APFS
+* Add other Linux File System support: BTRFS, XFS, ZFS
+* Add Bitlocker identification/support
+* Add ISO and UDF support
 * Other semi-smart carvers such as docx, xlsx, pptx, mp4, mbox, eml, msg, zip, doc, xls, ppt
 * Artifact Viewers (office, email, old office)
 * SQLite Viewer and subsequent reporting
-* Look into UDF, BTRFS, XFS, ZFS support
 * Jump List Parser/Viewer
 * Archive Extraction (tar, gzip, bzip2, xz, etc)
