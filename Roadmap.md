@@ -33,7 +33,7 @@ Roadmap for the v0.4 Release
 * Creating a Forensic Image in RAW or ZMG'd RAW format with MD5 and log file - Done
 * Store Filter Setting so it gets applied when re-opened. - Not Started
 * Switching from TSK filesystem parsing to manually parsing file systems on my own. - In Progress
-* Parsing FAT12/16/32, EXFAT, NTFS, and EXT2/3/4 - In Progress (FAT12/16/32 done)
+* Parsing FAT12/16/32, EXFAT, NTFS, and EXT2/3/4 - In Progress (FAT12/16/32, EXFAT done)
 
 Future Releases
 
