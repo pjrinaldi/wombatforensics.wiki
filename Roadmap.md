@@ -24,8 +24,8 @@ Roadmap for the v0.3 Release
 * Artifact Viewers (PDF Viewer Added) - Done
 * Implement lnk file parser/viewer - Done
 * Implement recycle bin INFO2/$I file parser/viewer - Done
-* Implement apfs support from sleuthkit - Done (Support was removed during v0.4 development)
-* Ensure reading all artifacts from HFS+ - Done (Support was removed during v0.4 development)
+* Implement apfs support from sleuthkit - Done (Support was removed during v0.4 development with removal of sleuthkit)
+* Ensure reading all artifacts from HFS+ - Done (Support was removed during v0.4 development with removal of sleuthkit)
 
 Roadmap for the v0.4 Release
 
@@ -33,17 +33,19 @@ Roadmap for the v0.4 Release
 * Creating a Forensic Image in RAW or ZMG'd RAW format with MD5 and log file - Done
 * Store Filter Setting so it gets applied when re-opened. - Not Started
 * Switching from TSK filesystem parsing to manually parsing file systems on my own. - In Progress
-* Parsing FAT12/16/32, EXFAT, NTFS, and EXT2/3/4 - In Progress (FAT12/16/32, EXFAT done)
+* Switch from dynamic libraries to static libraries for a lot of forensic/parsing libraries so if an arch package gets updated, it won't break my code
+* File system identification: FAT12/16/32, EXFAT, NTFS, EXT2/3/4, NTFS, HFS, HFS+, APFS, BTRFS, XFS, ZFS, BeFS, Bitlocker
+* Parsing FAT12/16/32, EXFAT, NTFS, and EXT2/3/4 - In Progress (FAT12/16/32, EXFAT, EXT2/3/4 done)
 
 Future Releases
 
-* Export Files to a Logical Forensic Image (SquashFS'd/EROSFS'd or some othe read-only FS Logical Image) - Not Started
-* Add Apple File System support: HFS, HFS+, and APFS
-* Add other Linux File System support: BTRFS, XFS, ZFS
-* Add Bitlocker identification/support
-* Add ISO and UDF support
+* Export Files to a Logical Forensic Image (SquashFS'd/EROSFS'd or some othe read-only FS Logical Image)
+* Add Apple File System parsing: HFS, HFS+, and APFS
+* Add other Linux File System parsing: BTRFS, XFS, ZFS
+* Add Bitlocker identification/parsing
+* Add ISO and UDF identification/parsing
 * Other semi-smart carvers such as docx, xlsx, pptx, mp4, mbox, eml, msg, zip, doc, xls, ppt
-* Artifact Viewers (office, email, old office)
+* Artifact Viewers (mbox, pst/ost, eml, office, old office)
 * SQLite Viewer and subsequent reporting
 * Jump List Parser/Viewer
-* Archive Extraction (tar, gzip, bzip2, xz, etc)
+* Archive Extraction (tar, gzip, bzip2, xz, lz4, zstd, etc)
