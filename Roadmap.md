@@ -34,7 +34,7 @@ Roadmap for the v0.4 Release
 * Store Filter Setting so it gets applied when re-opened. - Not Started
 * Switching from TSK filesystem parsing to manually parsing file systems on my own. - In Progress
 * Switch from dynamic libraries to static libraries for a lot of forensic/parsing libraries so if an arch package gets updated, it won't break my code
-* File system identification: FAT12/16/32, EXFAT, NTFS, EXT2/3/4, NTFS, HFS, HFS+, APFS, BTRFS, XFS, ZFS, BeFS, Bitlocker
+* File system identification: FAT12/16/32, EXFAT, NTFS, EXT2/3/4, NTFS, HFS, HFS+, APFS, BTRFS, XFS, ZFS, BeFS, Bitlocker, F2FS
 * Parsing FAT12/16/32, EXFAT, NTFS, and EXT2/3/4 - In Progress (FAT12/16/32, EXFAT, EXT2/3/4 done)
 
 Future Releases
