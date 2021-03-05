@@ -32,9 +32,9 @@ Roadmap for the v0.4 Release
 * Registry Viewer and subsequent reporting - Done
 * Creating a Forensic Image in RAW or ZMG'd RAW format with MD5 and log file - Done
 * Store Filter Setting so it gets applied when re-opened. - Not Started
-* Switching from TSK filesystem parsing to manually parsing file systems on my own. - In Progress
-* Switch from dynamic libraries to static libraries for a lot of forensic/parsing libraries so if an arch package gets updated, it won't break my code
-* File system identification: FAT12/16/32, EXFAT, NTFS, EXT2/3/4, NTFS, HFS, HFS+, APFS, BTRFS, XFS, ZFS, BeFS, Bitlocker, F2FS
+* Switching from TSK filesystem parsing to manually parsing file systems on my own. - Done
+* Maybe Switch from dynamic libraries to static libraries for a lot of forensic/parsing libraries so if an arch package gets updated, it won't break my code
+* File system identification: FAT12/16/32, EXFAT, NTFS, EXT2/3/4, NTFS, HFS, HFS+/X, APFS, BTRFS, XFS, BeFS, Bitlocker, F2FS, ISO, UDF, ReFS
 * Parsing FAT12/16/32, EXFAT, NTFS, and EXT2/3/4 - In Progress (FAT12/16/32, EXFAT, EXT2/3/4 done)
 
 Future Releases
@@ -42,8 +42,9 @@ Future Releases
 * Export Files to a Logical Forensic Image (SquashFS'd/EROSFS'd or some othe read-only FS Logical Image)
 * Add Apple File System parsing: HFS, HFS+, and APFS
 * Add other Linux File System parsing: BTRFS, XFS, ZFS
-* Add Bitlocker identification/parsing
-* Add ISO and UDF identification/parsing
+* Add ecryptfs identification/parsing
+* Add Bitlocker parsing
+* Add ISO and UDF parsing
 * Other semi-smart carvers such as docx, xlsx, pptx, mp4, mbox, eml, msg, zip, doc, xls, ppt
 * Artifact Viewers (mbox, pst/ost, eml, office, old office)
 * SQLite Viewer and subsequent reporting
