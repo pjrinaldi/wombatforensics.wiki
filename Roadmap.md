@@ -43,7 +43,7 @@ Roadmap for the v0.5 Release
 * Parse HFS+, HFS - In Progress
 * Implement nested zips - Not Started
 * Jump List Parser/Viewer - Not Started
-* Mbox Parser/Viewer - Not Started
+* Mbox Parser/Viewer - In Progress
 
 Future Releases
 
