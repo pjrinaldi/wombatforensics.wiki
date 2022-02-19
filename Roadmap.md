@@ -40,10 +40,12 @@ Roadmap for the v0.4 Release
 Roadmap for the v0.5 Release
 
 * Known Hash Matching - Done
-* Parse HFS+, HFS - In Progress
+* Parse HFS+ - Done
 * Implement nested zips - Not Started
 * Jump List Parser/Viewer - Not Started
-* Mbox Parser/Viewer - In Progress
+* Mbox Parser/Viewer - Done
+* Parse HFS - Not Started
+* Parse APFS - Not Started
 
 Future Releases
 
