@@ -45,7 +45,7 @@ Roadmap for the v0.5 Release
 * Jump List Parser/Viewer - Not Started
 * Mbox Parser/Viewer - Done
 * Parse HFS - Not Started
-* Parse APFS - Not Started
+* Parse APFS - In Progress
 
 Future Releases
 
