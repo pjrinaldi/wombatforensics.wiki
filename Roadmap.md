@@ -34,7 +34,7 @@ Roadmap for the v0.4 Release
 * Store Filter Setting so it gets applied when re-opened. - Not Started
 * Switching from TSK filesystem parsing to manually parsing file systems on my own. - Done
 * Maybe Switch from dynamic libraries to static libraries for a lot of forensic/parsing libraries so if an arch package gets updated, it won't break my code - Not implemented, will revisit later and decide if I want to do static libraries.
-* File system identification: FAT12/16/32, EXFAT, NTFS, EXT2/3/4, NTFS, HFS, HFS+/X, APFS, BTRFS, XFS, BeFS, Bitlocker, F2FS, ISO, UDF, ReFS
+* File system identification: FAT12/16/32, EXFAT, NTFS, EXT2/3/4, NTFS, HFS, HFS+/X, APFS, BTRFS, XFS, BeFS, Bitlocker, F2FS, ISO, UDF, ReFS - Done
 * Parsing FAT12/16/32, EXFAT, NTFS, and EXT2/3/4 - Done
 
 Roadmap for the v0.5 Release
@@ -46,6 +46,8 @@ Roadmap for the v0.5 Release
 * Mbox Parser/Viewer - Done
 * Parse HFS - Not Started
 * Parse APFS - In Progress
+* Parse ISO9660 - Done
+* Parse XFS - In Progress
 
 Future Releases
 
